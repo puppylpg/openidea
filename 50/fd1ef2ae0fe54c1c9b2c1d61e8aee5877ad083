@@ -1,0 +1,23 @@
+src/features/agents/conversation.ts
+  s_31ee0de0c4f011::t_e4ed06e89a178e 64-65,111-112
+src/features/agents/Markdown.test.tsx
+  s_31ee0de0c4f011::t_ddbf037006916e 135-136,284
+e2e/agentMarkdown.spec.ts
+  s_31ee0de0c4f011::t_a53ed076cc5bc4 3,129-136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.10",
+  "base_commit_sha": "50fd1ef2ae0fe54c1c9b2c1d61e8aee5877ad083",
+  "prompts": {},
+  "sessions": {
+    "s_31ee0de0c4f011": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c7a0-c699-7d21-baaa-9215cbba127e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "puppylpg <shininglhb@163.com>"
+    }
+  }
+}
