@@ -1,0 +1,66 @@
+src/features/agents/AgentsView.tsx
+  s_ec15f060dc211f::t_608f217197da0c 22,33,74-75,77,97,118-119,130,310,315-317,319-320,328,356-368,387-392,1094-1095,1136,1138-1147,1156-1157
+docs/zh/guide/agents.mdx
+  s_ec15f060dc211f::t_f1413085be9ab4 78,156-160
+docs/en/guide/agents.mdx
+  s_ec15f060dc211f::t_f8a60d2be27348 78,156-160
+src/platform/locales/text/zh.json
+  s_ec15f060dc211f::t_3d7eb29507ce43 919
+src/features/agents/taskWindows.ts
+  s_82d35e62445c79::t_65585147027117 130
+src/features/agents/store.ts
+  s_82d35e62445c79::t_bbc3a2bda7cda9 6,958-960,964-969,1345,1387,1452,2042,2045,2048,2059-2085,2087-2089,2094,2097-2109,2141,2156,2174,2212,2325,2341,2466,2469
+  s_ec15f060dc211f::t_2951cd490bffe0 2086,2095-2096,2198-2202
+src/features/agents/Agents.module.css
+  s_ec15f060dc211f::t_9ca87b0204b24e 267,276-277,287-289
+src/features/agents/SessionEditor.tsx
+  s_ec15f060dc211f::t_8abcea56932b45 245,249,253
+e2e/agentsDock.spec.ts
+  s_5563ebcac771d4::t_893c60f635b492 1,24-26,34,38-39,43-92,98-101,172-173,184
+  s_ec15f060dc211f::t_0f3d3d9e65757d 93-97
+src/platform/locales/text/en.json
+  s_ec15f060dc211f::t_8e3dc86e97b9bd 680
+src/features/agents/Composer.tsx
+  s_ec15f060dc211f::t_c9190fcba283f3 760-761
+src/features/agents/storeState.ts
+  s_82d35e62445c79::t_90af685e8724f5 115-116,162
+src/features/agents/taskWindows.test.ts
+  s_82d35e62445c79::t_d182c3ef21647f 40,108,165,173
+src/features/agents/store.test.ts
+  s_82d35e62445c79::t_3f45e368fbce12 6,13-14,19,21,103,156,325-347,355-358,361,364-413
+  s_ec15f060dc211f::t_6bbc9903383fed 106,348-354,359-360,362-363
+src/features/agents/AgentsView.test.tsx
+  s_ec15f060dc211f::t_a091a1cbc0ded9 29,132,136,252-289
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.10",
+  "base_commit_sha": "18c77a0a534c7a4f5402d5d6001c268ba54a3d9d",
+  "prompts": {},
+  "sessions": {
+    "s_5563ebcac771d4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c73a-d8bd-7251-8af2-e6fec48efa08",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "puppylpg <shininglhb@163.com>"
+    },
+    "s_82d35e62445c79": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c73a-c2c4-79c3-9171-b58ee06d47f6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "puppylpg <shininglhb@163.com>"
+    },
+    "s_ec15f060dc211f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c711-ab86-7450-988f-bdc0d1d76204",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "puppylpg <shininglhb@163.com>"
+    }
+  }
+}
